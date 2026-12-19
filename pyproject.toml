@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asterisk"
+version = "0.1.0a1"
+description = "Provider-neutral decision modeling over concepts, states, goals, actions, and uncertain outcomes"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [
+  { name = "Mindey", email = "mindey@mindey.com" },
+  { name = "Saya", email = "saya@saya.si" },
+]
+keywords = [
+  "decision modeling",
+  "goal modeling",
+  "risk",
+  "planning",
+  "Wikidata",
+  "provenance",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Programming Language :: Python :: 3.15",
+  "Topic :: Scientific/Engineering",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8", "pytest-cov>=5", "ruff>=0.9"]
+
+[project.urls]
+Homepage = "https://github.com/mindey/asterisk"
+Repository = "https://github.com/mindey/asterisk"
+Issues = "https://github.com/mindey/asterisk/issues"
+
+[tool.setuptools.packages.find]
+include = ["asterisk*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--strict-markers --strict-config"
+
+[tool.ruff]
+target-version = "py39"
+line-length = 100
+extend-exclude = ["docs/history", "docs/*.ipynb"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF", "PIE"]
+ignore = ["UP006", "UP007", "UP035"]

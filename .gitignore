@@ -1,38 +1,13 @@
-# General stuff
-# Python bytecode:
-*.py[co]
-/dist
-
-# Packaging files:
-*.egg*
-
-Virtualenv
-.env
-env
-.vimrc
-
-# Sphinx docs:
-build
-
-# Linux Editors
-*~
-\#*\#
-/.emacs.desktop
-/.emacs.desktop.lock
-.elc
-auto-save-list
-tramp
-.\#*
-*.swp
-*.swo
-
-# Mac
-.DS_Store
-._*
-
-# Windows
-Thumbs.db
-Desktop.ini
-
-# IPython Notebook
-.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.env/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
